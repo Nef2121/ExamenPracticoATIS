@@ -1,0 +1,11 @@
+com\mycompany\examenpracticodwa\GestorReservas.class
+com\mycompany\examenpracticodwa\EstadoReserva.class
+com\mycompany\examenpracticodwa\Reserva.class
+com\mycompany\examenpracticodwa\Validable.class
+com\mycompany\examenpracticodwa\Aula.class
+com\mycompany\examenpracticodwa\TipoEvento.class
+com\mycompany\examenpracticodwa\ReservaPractica.class
+com\mycompany\examenpracticodwa\ReservaEvento.class
+com\mycompany\examenpracticodwa\TipoAula.class
+com\mycompany\examenpracticodwa\ExamenPracticoDWA.class
+com\mycompany\examenpracticodwa\ReservaClase.class
